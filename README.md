@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Compression is Intelligence — a from-scratch demo
 
 Inspired by 3Blue1Brown's *Compression is Intelligence* (and Claude Shannon's
@@ -64,3 +65,6 @@ python3 ngram_model.py
 python3 entropy.py
 python3 benchmark.py   # encodes/decodes at every order internally
 ```
+=======
+# shannon_compression
+>>>>>>> 8b3f362a91c0551ad95d352749c65b698ea041af
